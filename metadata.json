@@ -1,0 +1,6 @@
+{
+  "name": "Golpa Nest",
+  "description": "سامانه هوشمند و آگهی‌محور واسطه‌گری خودرو و املاک گلپایگان (گلپا‌نست) با طراحی بولد و مدرن تحت برند گلپا-نست",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

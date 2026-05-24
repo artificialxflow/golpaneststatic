@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-neo-yellow: #f59e0b; /* Editorial accent warm amber */
+  --color-neo-green: #059669;
+  --color-neo-blue: #1d4ed8;
+  --color-neo-orange: #d97706;
+  --color-neo-pink: #db2777;
+}
+
+@layer base {
+  body {
+    background-color: #fdfcf8 !important;
+    color: #1a1a1a !important;
+    font-family: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Editorial Retro/Neo-brutalist custom layout utilities */
+  .neo-border {
+    border: 3px solid #0f172a;
+  }
+  .neo-shadow {
+    box-shadow: 4px 4px 0px 0px #0f172a;
+  }
+  .neo-shadow-sm {
+    box-shadow: 2px 2px 0px 0px #0f172a;
+  }
+  .neo-shadow-lg {
+    box-shadow: 8px 8px 0px 0px #0f172a;
+  }
+  .neo-shadow-active {
+    box-shadow: 1px 1px 0px 0px #0f172a;
+    transform: translate(3px, 3px);
+  }
+  .neo-btn {
+    border: 3.5px solid #0f172a;
+    box-shadow: 4px 4px 0px 0px #0f172a;
+    transition: all 0.15s ease;
+  }
+  .neo-btn:hover {
+    box-shadow: 2px 2px 0px 0px #0f172a;
+    transform: translate(2px, 2px);
+  }
+  .neo-btn:active {
+    box-shadow: 0px 0px 0px 0px #0f172a;
+    transform: translate(4px, 4px);
+  }
+}
+
+/* Custom scrollbar matching editorial ink & paper */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #f8f7f2;
+  border-left: 2px solid #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border: 2px solid #0f172a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0f172a;
+}
+
